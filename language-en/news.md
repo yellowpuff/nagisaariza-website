@@ -6,6 +6,28 @@ permalink: /en/news/
 order: 1
 ---
 
+<h3>January 2027</h3>
+<a href="../../news/chamber music concert2027_web.pdf">
+<img class="float-left" src="../../news/chamber music concert2027_web.pdf" alt="" width="320px" style="float:left;">
+</a>
+
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+
+<h3>December 2026</h3>
+<a href="../../news/StudentRecitalPoster2026_web.pdf">
+<img class="float-left" src="../../news/StudentRecitalPoster2026_web.pdf" alt="" width="320px" style="float:left;">
+</a>
+
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+
 <h3>June 2026</h3>
 <a href="../../news/BaySpo_Elena_E.pdf">
 <img class="float-left" src="../../news/BaySpo_Elena_E.pdf" alt="" width="320px" style="float:left;">

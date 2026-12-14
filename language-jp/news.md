@@ -6,6 +6,28 @@ permalink: /jp/news/
 order: 1
 ---
 
+<h3>2027年1月</h3>
+<a href="../../news/chamber music concert2027_web.pdf">
+<img class="float-left" src="../../news/chamber music concert2027_web.pdf" alt="" width="320px" style="float:left;">
+</a>
+
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+
+<h3>2026年12月</h3>
+<a href="../../news/StudentRecitalPoster2026_web.pdf">
+<img class="float-left" src="../../news/StudentRecitalPoster2026_web.pdf" alt="" width="320px" style="float:left;">
+</a>
+
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+<br><br><br><br>
+
 <h3>2026年6月</h3>
 <a href="../../news/BaySpo_Elena_J.pdf">
 <img class="float-left" src="../../news/BaySpo_Elena_J.pdf" alt="" width="320px" style="float:left;">
